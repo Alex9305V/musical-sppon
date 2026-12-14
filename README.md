@@ -1,14 +1,19 @@
-# musical-sppon
-=============
-More values
-## subheadline
-test  for crating a repo
-thisi a test. for the fiel 
-new logic 
 
-# Testing 
-**demo**
-__bold__
+# TEST Alejandro
 
-~~strike through~~
+## Description
+A web application built with .NET and React.
 
+## Technologies
+- C#
+- .NET
+- React
+- SQL Server
+
+## How to run
+```bash
+dotnet run
+```
+
+## Contributors
+Development Team ALEX
