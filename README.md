@@ -29,6 +29,23 @@ You can find more information here:
 | SQL Server | Database |
 | Git | Version control |
 
+
+
+# Default owner
+* @alejandro
+
+# Backend (.NET)
+/backend/ @backend-team
+
+# Frontend (React)
+/frontend/ @frontend-team
+
+# Database
+/database/ @dba-team
+
+# Documentation
+*.md @tech-writers
+
 ## Notes
 
 This application is built with .NET[^1] and React[^2].
