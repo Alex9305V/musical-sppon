@@ -1,0 +1,23 @@
+name: My First GitHub Workflow
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Download repository
+        uses: actions/checkout@v4
+
+      - name: Say hello
+        run: echo "Hello Alejandro! My workflow works!"
+
+      - name: Check HTML file
+        run: test -f index.html
+
+      - name: Finish
+        run: echo "All checks passed!"
